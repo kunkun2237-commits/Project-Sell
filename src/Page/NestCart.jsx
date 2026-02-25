@@ -55,7 +55,7 @@ export default function TechNestCart() {
             {/* Header - Matches Navbar Colors */}
             <header className="bg-neutral-900 text-white py-4 shadow-lg">
                 <div className="container mx-auto px-6 flex items-center justify-between">
-                    <a href="/product" className="flex items-center gap-2 text-xl hover:text-green-400 transition-colors">
+                    <a href="/Project-Sell/product" className="flex items-center gap-2 text-xl hover:text-green-400 transition-colors">
                         <FaArrowLeft className="text-xl" />
                         <span>Continue Shopping</span>
                     </a>

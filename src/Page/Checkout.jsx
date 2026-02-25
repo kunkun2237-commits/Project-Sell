@@ -5,6 +5,8 @@ import { MdLocalShipping, MdPayment } from "react-icons/md";
 import { IoIosCheckmarkCircle } from "react-icons/io";
 import { useCart } from "../Context/CartContext";
 import { useNavigate } from "react-router-dom";
+import abaQR from '../../public/Image/Qr/aba-qr.png';
+import acledaQR from '../../public/Image/Qr/acleda-qr.png';
 
 export default function Checkout() {
     const { items, clearCart } = useCart();
@@ -15,7 +17,7 @@ export default function Checkout() {
     const [loading, setLoading] = useState(false);
     const [showQRPayment, setShowQRPayment] = useState(false);
 
-    const shipping = 5.99;
+    const shipping = 2.00;
     const subtotal = items.reduce((sum, item) => sum + (item.price * item.qty), 0);
     const tax = subtotal * 0.08;
     const total = subtotal + shipping + tax;
@@ -57,7 +59,7 @@ export default function Checkout() {
                         className="flex items-center gap-2 text-2xl hover:text-green-400 transition-colors"
                     >
                         <FaArrowLeft className="text-2xl" />
-                        <span>Back to Cart</span>
+                        <span>Back</span>
                     </button>
                     <h1 className="text-4xl font-bold tracking-tight">TechNest</h1>
                     <div className="w-32"></div> {/* Spacer for balance */}
@@ -294,11 +296,7 @@ export default function Checkout() {
                                                 {/* Static QR Code Images */}
                                                 <div className="bg-gray-100 p-4 rounded-lg inline-block mb-4">
                                                     <img
-                                                        src={
-                                                            paymentMethod === 'aba_qr'
-                                                                ? "/Image/Qr/aba-qr.png"  // Match your current structure
-                                                                : "/Image/Qr/acleda-qr.png"
-                                                        }
+                                                        src={paymentMethod === 'aba_qr' ? abaQR : acledaQR}
                                                         alt={`${paymentMethod === 'aba_qr' ? 'ABA' : 'Acleda'} QR Code`}
                                                         className="w-48 h-48 mx-auto object-contain"
                                                         onError={(e) => {
@@ -515,7 +513,7 @@ function OrderConfirmation({ total, items }) {
 
                 <div className="bg-gray-50 rounded-xl p-6 mb-8">
                     <div className="text-2xl font-bold text-green-600 mb-2">Order Complete</div>
-                    <div className="text-lg font-semibold text-gray-900">Total: ${total.toFixed(2)}</div>
+                    <div className="text-lg font-semibold text-gray-900">Thank You</div>
                 </div>
 
                 <div className="space-y-4 mb-8">

@@ -11,7 +11,7 @@ import Login from "./Page/Login";
 import Register from "./Page/Register";
 import { CartProvider } from "./Context/CartContext.jsx";
 import { AlertProvider } from "./Context/AlertContext.jsx";
-import { AuthProvider } from "./Context/AuthContext.jsx"; // Add this
+import { AuthProvider } from "./Context/AuthContext.jsx";
 import Navbar from "./Components/Navbar";
 
 const AppContent = () => {
@@ -44,7 +44,8 @@ const App = () => {
     <AuthProvider>
       <AlertProvider>
         <CartProvider>
-          <BrowserRouter>
+          {/* Add basename here */}
+          <BrowserRouter basename="/Project-Sell">
             <AppContent />
           </BrowserRouter>
         </CartProvider>

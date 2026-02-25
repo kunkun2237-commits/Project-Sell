@@ -55,11 +55,6 @@ function Footer() {
                                     About Us
                                 </Link>
                             </li>
-                            <li>
-                                <Link to="/faq" className="text-gray-300 hover:text-white transition-colors">
-                                    FAQ
-                                </Link>
-                            </li>
                         </ul>
                     </div>
 
@@ -101,11 +96,11 @@ function Footer() {
                         <div className="space-y-3">
                             <div className="flex items-center space-x-3">
                                 <FaMapMarkerAlt className="text-green-500" />
-                                <span className="text-gray-300">123 Tech Street, Digital City</span>
+                                <span className="text-gray-300">280 Street, Phnom Penh City</span>
                             </div>
                             <div className="flex items-center space-x-3">
                                 <FaPhone className="text-green-500" />
-                                <span className="text-gray-300">+1 (555) 123-4567</span>
+                                <span className="text-gray-300">+884 (0) 2388889999</span>
                             </div>
                             <div className="flex items-center space-x-3">
                                 <FaEnvelope className="text-green-500" />
